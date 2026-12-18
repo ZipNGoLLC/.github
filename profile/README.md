@@ -16,7 +16,7 @@ ZipNGo, LLC is an independent software company founded by [Joseph Landry](https:
 
 | Product | Status | Platforms | Stack |
 | --- | --- | --- | --- |
-| **Egret Money** | `[In Development / Beta / Launched]` | macOS, Windows, Linux | TypeScript, Electron, React 19, Express 5, SQLite |
+| **Egret Money** | In Development | macOS, Windows, Linux | TypeScript, Electron, React 19, Express 5, SQLite |
 
 ### Key Capabilities
 
@@ -38,12 +38,11 @@ Egret Money is written end-to-end in **TypeScript**:
 ## Community & Contributing
 
 - **Bug Reports & Feedback:** Open an issue in the relevant repository once public, or reach out via email.
-- **Guidelines:** `[Link to CONTRIBUTING.md or Code of Conduct, if applicable]`
 
 ## Links & Contact
 
 - **GitHub:** [github.com/ZipNGoLLC](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FZipNGoLLC)
 - **Email:** [hello@egretmoney.app](mailto:hello@egretmoney.app)
-- **Socials:** `[Bluesky / Social Links, if ready to share]`
+- **Socials:** https://bsky.app/profile/egretmoney.app
 
 *© ZipNGo, LLC. All rights reserved unless otherwise specified in individual repositories.*
