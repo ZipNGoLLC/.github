@@ -6,7 +6,7 @@ Welcome to the official GitHub organization for **ZipNGo, LLC**. We build focuse
 
 ## About Us
 
-ZipNGo, LLC is an independent software company founded by [Joseph Landry](https://github.com/bluezeb12). This organization hosts our active product development, shared tooling, and documentation.
+ZipNGo, LLC is an independent software company. This organization hosts our active product development, shared tooling, and documentation.
 
 ## Flagship Product: Egret Money
 
@@ -14,9 +14,13 @@ ZipNGo, LLC is an independent software company founded by [Joseph Landry](https:
 
 **Egret Money** is a local-first, cross-platform desktop budgeting and cashflow application for macOS, Windows, and Linux. Built for **1099 contractors, freelancers, UGC/content creators, solo LLC owners**, and privacy-minded personal budgeters, it bridges the gap between irregular business income and personal cashflow—completely offline, with zero bank logins or recurring subscriptions.
 
+## Products
+
 | Product | Status | Platforms | Stack |
 | --- | --- | --- | --- |
 | **Egret Money** | In Development | macOS, Windows, Linux | TypeScript, Electron, React 19, Express 5, SQLite |
+| **GEDTree** | In Development | macOS, Windows, Linux, Web | JavaScript, Python | 
+| **GENView** | In Development | macOS, Windows, Linux, Web | JavaScript, Python | 
 
 ### Key Capabilities
 
