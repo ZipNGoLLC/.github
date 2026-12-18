@@ -22,7 +22,7 @@ ZipNGo, LLC is an independent software company. This organization hosts our acti
 | **GEDTree** | In Development | macOS, Windows, Linux, Web | JavaScript, Python | 
 | **GENView** | In Development | macOS, Windows, Linux, Web | JavaScript, Python | 
 
-### Key Capabilities
+### Egret Money: Key Capabilities
 
 - **Isolated Local Workspaces:** Hot-swap between `Freelancer / 1099`, `Personal / W-2`, and `Business / LLC Only` profiles, each with its own local database and receipt storage.
 - **1099 Invoicing & Tax Planning:** Flexible invoice tracking with weekend-adjusted settlement dates, a built-in PDF Invoice Builder, automated tax reserve set-asides, `Q1`–`Q4` quarterly tax tracking, and CSV deduction exports.
